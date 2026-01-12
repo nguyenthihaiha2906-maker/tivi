@@ -1,0 +1,42 @@
+@charset "utf-8";
+/* CSS Document */
+*{margin: auto;}
+.khung{
+	width: 960px;
+	height: 300px;
+	border: 1px solid rgba(132,126,126,1.00);
+}
+.xam{
+	background: rgba(201,200,200,1.00);
+	width: 960px;
+	height: 30px;
+}
+.menu{
+	width: 960px;
+	height: 38px;
+	background-image: url("../image/a.jpg");
+}
+.trang{
+	width: 960px;
+	height: 200px;
+}
+.menu ul li{
+	display: inline;
+	padding: 10px 30px;
+}
+.logo{
+	float: left;
+}
+.menu ul{
+	padding-top:10px;
+}
+.menu ul li a:hover{
+	color: red;
+}
+.menu ul li a{
+	text-decoration: none;
+	color: white;
+}
+.cuoi{
+	background: rgba(0,0,0,1.00);
+}
